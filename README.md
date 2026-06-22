@@ -73,6 +73,10 @@ Stores employee attendance records.
 * HRDashboard.xlsx
 * dashboard.png
 
+## Dashboard Preview
+<img width="1852" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/e44c826f-db8d-4214-b90b-c5f088510745" />
+
+
 ## Author
 
 Jaya Krishna Rai
